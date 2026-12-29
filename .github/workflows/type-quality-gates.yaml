@@ -120,7 +120,7 @@ jobs:
       - name: 'Run aislop'
         id: scan
         # yamllint disable-line rule:line-length
-        uses: lfreleng-actions/aislop-scan-action@a08560b1192d84439e310dfdb9f22c2ada09c585  # v0.4.3
+        uses: lfreleng-actions/aislop-scan-action@e5f33a90a9ae5e40f247c73e3fc3f1bda6ff1b77  # v0.8.0
         with:
           scan-mode: 'full'
           # Annotations list the top findings even when they are already
