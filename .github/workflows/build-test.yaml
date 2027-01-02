@@ -307,7 +307,7 @@ jobs:
       - name: "Generate SBOM"
         id: sbom
         # yamllint disable-line rule:line-length
-        uses: lfreleng-actions/sbom-action@c72accdbe6dfdabcf1d21c617d23aef46ca785cd  # v0.10.2
+        uses: lfreleng-actions/sbom-action@be83fdb780221d45c6883ec157f62bb4d11d2b35  # v0.10.4
         with:
           backend: 'python'
           # This job holds no permissions, secrets or runner beyond those
